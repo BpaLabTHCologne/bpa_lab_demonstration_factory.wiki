@@ -1,15 +1,28 @@
 # Preparations
 
+> :information_source: Error-free use of the productive environment is currently only possible with the BPA-Lab computer
+
 1. First, the power strip for the TP-Link (WLAN router), Raspberry Pi (MQTT broker) and the factory must be switched on
 
-2. Then the power cable for the warehouse robot must be connected and the warehouse robot must be switched on via the TXT controller
+2. Then the power cable for the warehouse robot must be connected and the warehouse robot must be switched on via the TXT-controller
 
-3. After a short time, check on both the TXT controller of the warehouse robot and the factory whether they have automatically connected to the local network of the BPA-Lab
+3. After a short time, check on both the TXT-controller of the warehouse robot and the factory whether they have automatically connected to the local network of the BPA-Lab
 
-4. Now the program “FactoryMainBPALabThKoeln.py” must be loaded on the TXT controller of the factory and then started
+4. Now the program “FactoryMainBPALabThKoeln.py” must be loaded on the TXT-controller of the factory and then started. It is important that the program runs continuously during execution and is not switched on and off (if it has to be stopped and restarted anyway: follow the instructions in [Factory does not send MQTT messages](https://github.com/BpaLabTHCologne/bpa_lab_demonstration_factory/wiki/Use-of-the-productive-environment-of-the-model-factory/_edit#factory-does-not-send-mqtt-messages))
 
-Nach diesen Schritten kann
+5. Next, the BPA-Lab computer must be connected to the local BPA-Lab network via WLAN and must be given Internet access via a LAN connection
 
-# Bekannte Probleme und Lösungen im Betrieb
+After these preparations, you can continue with step 5 of README.md
 
-## Fabrik sendet keine MQTT-Nachrichten wä
+# Known errors during execution and their solution
+
+## Factory does not send MQTT messages
+
+There may be a problem in the MQTT communication between the “FactoryMainBPALabThKoeln.py” running on the TXT controller of the factory and the Docker container “bpa_lab_manufacturing_process”.
+
+This error can occur if, for example, the program “FactoryMainBPALabThKoeln.py” stops and is restarted on the TXT controller of the factory. This breaks the connection between the mentioned program and the docker container “bpa_lab_manufacturing_process”. 
+
+**To fix the problem, the docker container “bpa_lab_manufacturing_process” must also be restarted after restarting the program.**
+
+
+  
