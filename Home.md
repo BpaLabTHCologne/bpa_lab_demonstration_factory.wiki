@@ -1,6 +1,6 @@
-Willkommen zum Wiki der Modellfabrik (bpa_lab_demonstration_factory)!
+Welcome to the wiki of the model factory (bpa_lab_demonstration_factory)!
 
-Es finden sich Seiten auf denen erweiterte Dokumentation für die folgenden Inhalte zur Verfügung stehen:
+You will find pages on which extended documentation for the following contents is available:
 
-* Nutzung der produktiven Umgebung der Modellfabrik an dem Campus Gummersbach
-* Nutzung der Datenarchitektur für die datengetriebene Prozessanalyse und -überwachung
+* Use of the productive environment of the model factory at the Gummersbach campus
+* Use of the data architecture for data-driven process analysis and monitoring
