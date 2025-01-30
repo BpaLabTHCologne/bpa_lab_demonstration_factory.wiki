@@ -12,9 +12,15 @@
 
 > For the **TXT controller of the factory**, use the **touchscreen** to go to **Settings** and then **Network**. There should be the item **Wi-Fi** with the display **Connected to BPALabLocal**. If this is the case, the factory is correctly connected to the local network
 
-4. Now the program “FactoryMainBPALabThKoeln.py” must be loaded on the TXT-controller of the factory and then started. It is important that the program runs continuously during execution and is not switched on and off (if it has to be stopped and restarted anyway: follow the instructions in [Factory does not send MQTT messages](https://github.com/BpaLabTHCologne/bpa_lab_demonstration_factory/wiki/Use-of-the-productive-environment-of-the-model-factory/_edit#factory-does-not-send-mqtt-messages))
+4. Now the program **ThKBpaLabFactory.py** must be loaded on the TXT-controller of the factory and then started.
+ 
+> Use the **touchscreen** of the TXT-controller of the factory and go to **File**. You need to click on the folder **ThKBpaLabFactory** and then on the file **ThKBpaLabFactory.py**. Afterwards you should be able to click **Load**. Now you can just start the program via the red power button on the touchscreen showing **ThKBpaLabFactory**.
 
-5. Next, the BPA-Lab computer must be connected to the local BPA-Lab network via WLAN and must be given Internet access via a LAN connection
+> :information_source: It is important that the program runs continuously during execution and is not switched on and off (if it has to be stopped and restarted anyway: follow the instructions in [Factory does not send MQTT messages](https://github.com/BpaLabTHCologne/bpa_lab_demonstration_factory/wiki/Use-of-the-productive-environment-of-the-model-factory/_edit#factory-does-not-send-mqtt-messages))
+
+5. Next, the BPA-Lab computer must be **connected to the local BPA-Lab network via WLAN** and must be given **Internet access via a LAN connection**. The The LAN connection box **S.17.1.A07** must be used.
+
+> :information_source: The LAN connection must be activated individually for each computer. Therefore, **the LAN connection can only work with the BPA Lab computer at the moment**
 
 After these preparations, you can continue with step 5 of README.md
 
@@ -27,6 +33,3 @@ There may be a problem in the MQTT communication between the “FactoryMainBPALa
 This error can occur if, for example, the program “FactoryMainBPALabThKoeln.py” stops and is restarted on the TXT controller of the factory. This breaks the connection between the mentioned program and the docker container “bpa_lab_manufacturing_process”. 
 
 **To fix the problem, the docker container “bpa_lab_manufacturing_process” must also be restarted after restarting the program.**
-
-
-  
