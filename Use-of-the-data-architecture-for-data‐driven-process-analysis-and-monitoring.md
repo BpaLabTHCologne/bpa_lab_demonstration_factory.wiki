@@ -8,5 +8,10 @@
 
 # How to use Grafana?
 
+1. Once the Docker containers have been started and booted, Grafana can be accessed as a service via http://localhost:3008/.
 
+2. A login screen now appears in which the username **admin** and the password **admin** must be entered.
 
+3. The next step is to set a new password, but this should simply be skipped using the **Skip** button.
+
+![Skip_Grafana](https://github.com/user-attachments/assets/104db248-508a-4532-af46-5ac2e5d7f64f)
