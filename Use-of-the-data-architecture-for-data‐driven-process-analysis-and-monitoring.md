@@ -15,3 +15,7 @@
 3. The next step is to update your password, but this should simply be skipped using the **Skip** button.
 
 ![Skip_Grafana](https://github.com/user-attachments/assets/b3b73565-d223-4e63-99e3-a5c0fef0eced)
+
+4. The “Dashboards” area can be opened via the side menu. The various dashboards should already be available there. Click on the dashboard to display it.
+
+![Menübereich_Dashboard_Grafana](https://github.com/user-attachments/assets/08bd9437-4442-4513-ab6a-30f5c4451630)
