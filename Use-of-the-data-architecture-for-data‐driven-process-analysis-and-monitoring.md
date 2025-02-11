@@ -12,6 +12,6 @@
 
 2. A login screen now appears in which the username **admin** and the password **admin** must be entered.
 
-3. The next step is to set a new password, but this should simply be skipped using the **Skip** button.
+3. The next step is to update your password, but this should simply be skipped using the **Skip** button.
 
-![Skip_Grafana](https://github.com/user-attachments/assets/104db248-508a-4532-af46-5ac2e5d7f64f)
+![Skip_Grafana](https://github.com/user-attachments/assets/b3b73565-d223-4e63-99e3-a5c0fef0eced)
