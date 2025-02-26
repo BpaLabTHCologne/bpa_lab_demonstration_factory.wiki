@@ -8,6 +8,8 @@
 
 # How to use Grafana?
 
+> :information_source: The following explanation assumes that the necessary configurations were carried out when the system was first installed or reinstalled; if not, this must be done later. See the following Wiki entry: https://github.com/BpaLabTHCologne/bpa_lab_demonstration_factory/wiki/Necessary-configurations-for-the-use-of-the-data-architecture-during-initial-installation-or-reinstallation
+
 1. Once the Docker containers have been started and booted, Grafana can be accessed as a service via http://localhost:3008/.
 
 2. A login screen now appears in which the username **admin** and the password **admin** must be entered.
