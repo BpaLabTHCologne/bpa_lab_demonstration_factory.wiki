@@ -55,3 +55,60 @@ These configurations are necessary so that the timestamp data fields of the even
 ![Lösche_den_index](https://github.com/user-attachments/assets/57f20a1c-9f95-4764-8411-ed9d0d08d4bb)
 
 This completes the necessary configurations for Elasticsearch and you can close Kibana again.
+
+
+# Configurations in Grafana
+
+Following the configuration of Elasticsearch, the remaining configurations can be carried out in Grafana. So that the existing dashboards can be used.
+
+1. Access the Grafana service via http://localhost:3008/.
+
+2. A login screen now appears in which the username **admin** and the password **admin** must be entered.
+
+3. The next step is to update your password, but this should simply be skipped using the Skip button (see the following image).
+
+![Skip_Grafana](https://github.com/user-attachments/assets/3966fb50-76d6-4d2f-b009-190265124ba4)
+
+4. You are now in the home screen. Here you can open a side menu in the left-hand corner. There you have to click on **Connections** and then on **Add new connection** (see the following image).
+
+![Neue_Verbindung_hinzufügen](https://github.com/user-attachments/assets/76b076b4-3909-4c4b-9749-2f4ef149359f)
+
+5. Then search for **Trino** in the search bar and click on it (see the following image).
+
+![Trino_Verbindung](https://github.com/user-attachments/assets/2ef6982c-a9c6-482a-9d9e-ef155c8b160b)
+
+6. You can then click on **Install** in the right-hand corner.
+
+7. After the installation you can open the side menu again and click on **Data sources** via **Connections** (see the following image).
+
+![Datenquellen_anzeigen](https://github.com/user-attachments/assets/7a07a08e-0d0b-4139-af63-417f09b4a2de)
+
+8. Then click on **Add new data source** in the top right-hand corner.
+
+9. Search for **Trino** and click on it (see the following image).
+
+![Trino_Datenquelle_hinzufügen](https://github.com/user-attachments/assets/915ba0dd-1b79-43d2-ac6d-5032756ef600)
+
+10. Then you can configure Trino as a data source. Here you just have to enter `http://trino:8080` under **URL**. Then click on **Save & test** (see the following image). The connection should have been successfully established.
+
+![Trino_Datenquelle_konfigurieren](https://github.com/user-attachments/assets/4e2874ed-100d-4d1c-8caa-96ef8c1c8b9a)
+
+11. Now you can click on **Dashboards** in the side menu (see the following image).
+
+![Dashboards](https://github.com/user-attachments/assets/05aad94d-e54f-4339-a3a8-c5cd74be434c)
+
+12. Dann musst du unter **New** auf **Import** klicken (see the following image).
+
+![Import_Dashboard](https://github.com/user-attachments/assets/dbda6fe8-6c26-40d9-9e2d-3eb961838575)
+
+13. Import one of the dashboards located in your locally cloned project **bpa_lab_demonstration_factory** in the **grafana_dashboards** folder. The dashboards must be imported individually.
+
+14. When you open one of the dashboards, nothing will be displayed at first and an error icon will be displayed in the left corner of each element of the dashboard. To fix this you have to go into edit mode and hold the mouse pointer over an element. Then you will see a **menu option (three dots)** that you need to click on. Then click on **Edit** (see the following image as example).
+
+![Editieren_von_Element](https://github.com/user-attachments/assets/ab29bcb9-f5dd-4475-9bac-74410214a96b)
+
+15. Click on **Refresh** (see the following image). and the error symbol in the left corner should disappear. As mentioned, each element of each of the dashboards must be refreshed once in this way for them to work.
+
+![Refreshen_Element](https://github.com/user-attachments/assets/dafd26e9-83da-4b8e-a1ce-2b1eeb20e557)
+
+This completes all the necessary configurations so that the data architecture and dashboards can function correctly.
