@@ -1,10 +1,10 @@
-# Running through an end-to-end process instance with production process
+# Running through an end-to-end process instance with production process (to be updated)
 
-1. If not already done, an order must first be sent via the front-end single page application: http://localhost:5173/.
+1. If not already done, an process (BPALabBikeFactoryOrderManagement) must first be started via the Camunda tasklist component (http://localhost:8082) in the "processes view". The BPALabBikeFactoryOrderManagement will initiate the end to end scenario involving other processes. Other processes may be started for testing purposes.
 
-> :information_source: It is important to note that there is no response from the front-end single page application after sending. For this reason, Operate: http://localhost:8081/ must be used to check whether a process instance of the order management process has been started. This may take a few seconds. The username and password for Operate and Tasklist is **demo**.
+> :information_source: It is important to note that a regular cleanup of old instances is recommended. For this purpose, Operate: http://localhost:8081/ can be used to check for running process instances and to cancel them. The username and password for Operate and Tasklist is **demo**.
 
-2. Open the Tasklist: http://localhost:8082/ if not already done and click on the user task **"Create customer order status ”**. Then click on **"Assign to me"** and to complete the user task click on **"Complete Task ”**.
+2. Click in the Camunda tasklist at Task on the user task **"choose bikes ”**. Then click on **"Assign to me"**, enter the parameters and complete the user task by clicking on **"Complete Task ”**.
 
 3. Stay in the tasklist and execute the next user task **"Create production order"** which appears after a few seconds in the same way as in step 2.
 
