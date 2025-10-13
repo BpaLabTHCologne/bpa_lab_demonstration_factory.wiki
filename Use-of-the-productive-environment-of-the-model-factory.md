@@ -2,7 +2,9 @@
 
 > :information_source: Error-free use of the productive environment is currently only possible with the BPA-Lab computer
 
-1. First, the power strip for the TP-Link (WLAN router), Raspberry Pi (MQTT broker) and the factory must be switched on
+1. 
+a) First, the power strip for the TP-Link (WLAN router) and Raspberry Pi (MQTT broker) must be switched on 
+b) Second, the power strip for the factory need to be switched on
 
 2. Then the power cable for the warehouse robot must be connected and the warehouse robot must be switched on via the TXT-controller
 
@@ -18,9 +20,12 @@
 
 > :information_source: It is important that the program runs continuously during execution and is not switched on and off (if it has to be stopped and restarted anyway: follow the instructions in [Factory does not send MQTT messages](https://github.com/BpaLabTHCologne/bpa_lab_demonstration_factory/wiki/Use-of-the-productive-environment-of-the-model-factory/_edit#factory-does-not-send-mqtt-messages))
 
-5. Next, the BPA-Lab computer must be **connected to the local BPA-Lab network via WLAN** and must be given **Internet access via a LAN connection**. The The LAN connection box **S.17.1.A07** must be used.
+5a. Next, the BPA-Lab computer must be **connected to the local BPA-Lab network via WLAN** and must be given **Internet access via a LAN connection**. The The LAN connection box **S.17.1.A07** must be used.
 
 > :information_source: The LAN connection must be activated individually for each computer. Therefore, **the LAN connection can only work with the BPA Lab computer at the moment**
+
+5b. In case another computer shall be used, two WLAN adapter are required. One shall be connected to the local BPA-Lab network and the other one to WLAN with internet acess. 
+
 
 After these preparations, you can continue with step 5 of README.md
 
