@@ -1,4 +1,6 @@
-# Running through an end-to-end process instance with production process (to be updated)
+# Running through an end-to-end process instance with production process (work in progress)
+
+0. In case a connection to the physical model factory via MQTT broker shall be used the steps in "Use of the productive environment of the model factory" have to be followed. 
 
 1. If not already done, an process (BPALabBikeFactoryOrderManagement) must first be started via the Camunda tasklist component (http://localhost:8082) in the "processes view". The BPALabBikeFactoryOrderManagement will initiate the end to end scenario involving other processes. Other processes may be started for testing purposes.
 
