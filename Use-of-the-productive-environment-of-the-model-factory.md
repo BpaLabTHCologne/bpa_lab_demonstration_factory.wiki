@@ -2,9 +2,9 @@
 
 1. First, the power strip for the TP-Link (WLAN router) and Raspberry Pi (running the MQTT broker) must be switched on.
 
-2. Second, the power strip for the factory need to be switched on 
+2. After a few seconds, the power strip for the factory need to be switched on. 
 
-3. Then the power cable for the warehouse robot must be connected and the warehouse robot must be switched on via the TXT-controller
+3. (optionally) Then the power cable for the warehouse robot must be connected and the warehouse robot must be switched on via the TXT-controller
 
 4. After a short time, check on both the TXT-controller of the warehouse robot and the factory whether they have automatically connected to the local network of the BPA-Lab. 
 
