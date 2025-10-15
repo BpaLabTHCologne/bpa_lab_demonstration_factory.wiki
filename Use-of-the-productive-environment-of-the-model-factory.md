@@ -18,7 +18,7 @@
 
 > :information_source: It is important that the program runs continuously during execution and is not switched on and off (if it has to be stopped and restarted anyway: follow the instructions in [Factory does not send MQTT messages](https://github.com/BpaLabTHCologne/bpa_lab_demonstration_factory/wiki/Use-of-the-productive-environment-of-the-model-factory/_edit#factory-does-not-send-mqtt-messages))
 
-5a. In case you use the BPA-Lab computer, it must be **connected to the local BPA-Lab network via WLAN** and must be given **Internet access via a LAN connection**. The The LAN connection box **S.17.1.A07** must be used.
+5a. In case you use the BPA-Lab computer, it must be **connected to the local BPA-Lab network via WLAN** and must be given **Internet access via a LAN connection**. The LAN connection box **S.17.1.A07** must be used.
 
 > :information_source: The LAN connection must be activated individually for each computer. Therefore, **the LAN connection can only work with the BPA Lab computer at the moment**
 
