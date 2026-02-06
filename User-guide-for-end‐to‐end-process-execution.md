@@ -1,4 +1,4 @@
-# Running through an end-to-end process instance with production process (work in progress). The scenario may vary depending on the input parameter. E.g. products may be on stock and therefor production process may be skipped. Please also consider the remarks / explanations in the user forms.
+Running through an end-to-end process instance with production process (work in progress). The scenario may vary depending on the input parameter. E.g. products may be on stock and therefor production process may be skipped. Please also consider the remarks / explanations in the user forms.
 
 0. In case a connection to the physical model factory via MQTT broker shall be used the steps in "Use of the productive environment of the model factory" have to be followed. 
 
