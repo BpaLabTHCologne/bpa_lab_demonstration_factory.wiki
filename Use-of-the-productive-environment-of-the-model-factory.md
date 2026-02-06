@@ -12,9 +12,9 @@
 
 > For the **TXT controller of the factory**, use the **touchscreen** to go to **Settings** and then **Network**. There should be the item **Wi-Fi** with the display **Connected to BPALabLocal**. If this is the case, the factory is correctly connected to the local network
 
-5. Now the program **ThKBpaLabFactory.py** must be loaded on the TXT-controller of the factory and then started.
+5. Now the program **ThKBpaLabFactory.py** must first be loaded on the TXT-controller of the factory and then started.
  
-> Use the **touchscreen** of the TXT-controller of the factory and go to **File**. You need to click on the folder **ThKBpaLabFactory** and then on the file **ThKBpaLabFactory.py**. Afterwards you should be able to click **Load**. Now you can just start the program via the red power button on the touchscreen showing **ThKBpaLabFactory**.
+> Use the **touchscreen** of the TXT-controller of the factory and go to **File**. You need to click on the folder **ThKBpaLabFactory** and then on the file **ThKBpaLabFactory.py**. Afterwards you should be able to click **Load**. Now you can just start the program via the red button on the touchscreen showing **ThKBpaLabFactory**.
 
 > :information_source: It is important that the program runs continuously during execution and is not switched on and off (if it has to be stopped and restarted anyway: follow the instructions in [Factory does not send MQTT messages](https://github.com/BpaLabTHCologne/bpa_lab_demonstration_factory/wiki/Use-of-the-productive-environment-of-the-model-factory/_edit#factory-does-not-send-mqtt-messages))
 
