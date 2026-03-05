@@ -1,5 +1,7 @@
 # Preparations
 
+Ideally, before starting the process applications (escpecially the manufacturing container) the IOT parts of the BPA Lab should be started as follows. Otherwise, restart of the container may be required (refer to issues):
+
 1. First, the power strip for the TP-Link (WLAN router) and Raspberry Pi (running the MQTT broker) must be switched on.
 
 2. After a few seconds, the power strip for the factory need to be switched on. 
